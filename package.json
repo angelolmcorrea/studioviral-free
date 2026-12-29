@@ -1,0 +1,28 @@
+{
+  "name": "studioviral",
+  "version": "1.0.0",
+  "private": true,
+  "description": "StudioViral: agenda, gera e publica carrosséis no Instagram. Grátis para uso não comercial.",
+  "license": "SEE LICENSE IN LICENSE.md",
+  "engines": {
+    "node": ">=24"
+  },
+  "packageManager": "pnpm@10.18.2",
+  "scripts": {
+    "preparar": "pnpm build && pnpm --filter @studioviral/api migrate:up && pnpm --filter @studioviral/api seed",
+    "atualizar": "pnpm install && pnpm build && pnpm --filter @studioviral/api migrate:up",
+    "iniciar": "pnpm --filter @studioviral/api start",
+    "worker": "pnpm --filter @studioviral/worker start",
+    "usuario": "pnpm --filter @studioviral/api criar-usuario",
+    "token-worker": "pnpm --filter @studioviral/api gerar-token-worker",
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm -r --workspace-concurrency=1 test"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild",
+      "sharp"
+    ]
+  }
+}

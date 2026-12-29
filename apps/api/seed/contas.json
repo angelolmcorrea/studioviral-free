@@ -1,0 +1,17 @@
+{
+  "contas": [
+    {
+      "id": "minhaconta",
+      "nome": "Minha Conta",
+      "handle": "minhaconta",
+      "igUserId": null,
+      "cor": "#C2513B",
+      "modo": "ensaio",
+      "slots": [
+        { "chave": "Seg-0900", "diaSemana": 1, "hora": "09:00", "formato": "carrossel", "pilar": "Dica rápida" },
+        { "chave": "Qua-1200", "diaSemana": 3, "hora": "12:00", "formato": "carrossel", "pilar": "Erro comum do meu público" },
+        { "chave": "Sex-1800", "diaSemana": 5, "hora": "18:00", "formato": "carrossel", "pilar": "Bastidores" }
+      ]
+    }
+  ]
+}

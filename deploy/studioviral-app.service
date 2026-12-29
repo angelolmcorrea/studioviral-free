@@ -1,0 +1,23 @@
+[Unit]
+Description=StudioViral API e painel
+After=network.target postgresql.service
+StartLimitIntervalSec=300
+StartLimitBurst=10
+
+[Service]
+Type=simple
+User=studioviral
+Group=studioviral
+# Só o dotenv depende do cwd (lê o .env daqui); o .env usa caminhos absolutos para MEDIA_DIR e SECRETS_DIR.
+WorkingDirectory=/srv/studioviral/app/apps/api
+# Cookie com Secure e PUBLIC_BASE_URL obrigatório dependem disto.
+Environment=NODE_ENV=production
+ExecStart=/usr/bin/node dist/server.js
+Restart=always
+RestartSec=3
+# SIGTERM espera publicação/coleta em curso (até 9 min no código); 10 min aqui para o systemd não matar antes.
+TimeoutStopSec=600
+KillSignal=SIGTERM
+
+[Install]
+WantedBy=multi-user.target

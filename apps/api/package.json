@@ -1,0 +1,38 @@
+{
+  "name": "@studioviral/api",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsup",
+    "start": "node dist/server.js",
+    "typecheck": "tsc --noEmit",
+    "importar-token": "tsx scripts/importar-token.ts",
+    "test": "tsx --test --test-concurrency=1 \"src/**/*.test.ts\" \"test/**/*.test.ts\"",
+    "migrate:up": "node-pg-migrate up -m migrations -j sql --envPath .env",
+    "migrate:down": "node-pg-migrate down -m migrations -j sql --envPath .env",
+    "migrate:test": "node-pg-migrate up -m migrations -j sql --envPath .env -d DATABASE_URL_TEST",
+    "criar-usuario": "tsx scripts/criar-usuario.ts",
+    "seed": "tsx scripts/seed-contas.ts",
+    "gerar-token-worker": "tsx scripts/gerar-token-worker.ts",
+    "pedido-manual": "tsx scripts/pedido-manual.ts",
+    "pode-deployar": "tsx scripts/pode-deployar.ts"
+  },
+  "dependencies": {
+    "@fastify/static": "9.0.0",
+    "dotenv": "^17.0.0",
+    "fastify": "^5.0.0",
+    "node-pg-migrate": "^8.0.0",
+    "pg": "^8.11.0",
+    "sharp": "^0.34.5"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/pg": "^8.11.0",
+    "pino-pretty": "^13.0.0",
+    "tsup": "^8.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^6.0.0"
+  }
+}

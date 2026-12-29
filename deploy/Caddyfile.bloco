@@ -1,0 +1,10 @@
+studioviral.exemplo.com.br {
+    encode zstd gzip
+    # O worker sobe vídeo de até 300 MB (a API recusa acima disso com 413); o padrão de outros blocos (1 MB) quebraria o upload.
+    request_body {
+        max_size 320MB
+    }
+    # Sem diretiva `log`: não há log de acesso, então o token do link de mídia (/api/publico/midia/<token>.jpg)
+    # nunca vai para arquivo. Não acrescentar `log` aqui.
+    reverse_proxy 127.0.0.1:3024
+}

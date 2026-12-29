@@ -1,0 +1,36 @@
+{
+  "contas": [
+    {
+      "id": "lojaexemplo",
+      "nome": "Loja Exemplo",
+      "handle": "lojaexemplo",
+      "igUserId": "17840000000000003",
+      "cor": "#00A3C4",
+      "modo": "ensaio",
+      "slots": [
+        { "chave": "Seg-0800", "diaSemana": 1, "hora": "08:00", "formato": "reel", "pilar": "Café com dica" },
+        { "chave": "Ter-1200", "diaSemana": 2, "hora": "12:00", "formato": "carrossel", "pilar": "Dica no escritório" },
+        { "chave": "Qua-1800", "diaSemana": 3, "hora": "18:00", "formato": "reel", "pilar": "Dica que vira sistema" },
+        { "chave": "Qui-0800", "diaSemana": 4, "hora": "08:00", "formato": "carrossel", "pilar": "Produto próprio / golpe com defesa" },
+        { "chave": "Sex-1130", "diaSemana": 5, "hora": "11:30", "formato": "reel", "pilar": "Humor de TI" }
+      ]
+    },
+    {
+      "id": "outraconta",
+      "nome": "Outra Conta",
+      "handle": "outraconta_1",
+      "igUserId": "17840000000000004",
+      "cor": "#C8102E",
+      "modo": "desligado",
+      "slots": [
+        { "chave": "Dom-1900", "diaSemana": 0, "hora": "19:00", "formato": "reel", "pilar": "Dica do dia" },
+        { "chave": "Seg-1900", "diaSemana": 1, "hora": "19:00", "formato": "reel", "pilar": "Dica do dia" },
+        { "chave": "Ter-1900", "diaSemana": 2, "hora": "19:00", "formato": "reel", "pilar": "Dica do dia" },
+        { "chave": "Qua-1900", "diaSemana": 3, "hora": "19:00", "formato": "reel", "pilar": "Dica do dia" },
+        { "chave": "Qui-1900", "diaSemana": 4, "hora": "19:00", "formato": "reel", "pilar": "Dica do dia" },
+        { "chave": "Sex-1900", "diaSemana": 5, "hora": "19:00", "formato": "reel", "pilar": "Dica do dia" },
+        { "chave": "Sab-1900", "diaSemana": 6, "hora": "19:00", "formato": "reel", "pilar": "Dica do dia" }
+      ]
+    }
+  ]
+}

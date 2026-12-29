@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+/* Linguagem visual inspirada no ZapFlow OS, de Matheus Mongarde (MIT; ver licencas/ZapFlow-MIT.txt). */
+@theme {
+  --font-sans: "Plus Jakarta Sans Variable", "Segoe UI", Arial, sans-serif;
+  --color-fundo: #f3f4f7;
+  --color-pagina: #eef0f3;
+  --color-cartao: #ffffff;
+  --color-filete: #e4e6ec;
+  --color-tinta: #111318;
+  --color-apoio: #4d5360;
+  --color-suave: #5f6572;
+  --color-acao: #111318;
+  --color-acao-hover: #2b303b;
+  --color-acao-texto: #ffffff;
+  --color-foco: #111318;
+  --color-coral: #f2553d;
+  --color-coral-claro: #fcd5cc;
+  --color-vidro: rgb(255 255 255 / 0.52);
+  --color-vidro-forte: rgb(255 255 255 / 0.78);
+  --color-vidro-borda: rgb(255 255 255 / 0.75);
+  --color-trilho: rgb(17 19 24 / 0.08);
+  --color-coluna: #979ca6;
+  --color-ok: #047857;
+  --color-alerta: #b26800;
+  --color-erro: #c93c34;
+  --color-ensaio: #e39a2e;
+  --color-feriado: #e9ebf0;
+  --color-borda: #d5d9e2;
+  --color-chip-ok: #0f6b3a;
+  --color-chip-ok-fundo: #e2f4ea;
+  --color-tracejado: #8e94a0;
+  --color-erro-claro: #fcedec;
+  --color-erro-texto: #a3271f;
+  --color-alerta-claro: #fbf1e4;
+  --color-alerta-texto: #7a4800;
+  --color-info-claro: #e2f0f8;
+  --color-info-texto: #00566b;
+  --shadow-cartao: 0 1px 0 rgb(17 19 24 / 0.03), 0 8px 24px -14px rgb(17 19 24 / 0.14);
+  --shadow-menu: 0 12px 30px -12px rgb(17 19 24 / 0.16);
+}
+
+:root { color-scheme: light; --painel: linear-gradient(180deg, #e4e5ea 0%, #ebecef 48%, #f1f1f3 100%); }
+[data-theme="dark"] {
+  color-scheme: dark;
+  --painel: linear-gradient(180deg, #1b1d23 0%, #17191e 60%, #141519 100%);
+  --color-fundo: #23262e;
+  --color-pagina: #0f1014;
+  --color-cartao: #1a1c22;
+  --color-filete: #2b2e37;
+  --color-tinta: #f3f4f6;
+  --color-apoio: #bcc1cb;
+  --color-suave: #a3a9b5;
+  --color-acao: #f3f4f6;
+  --color-acao-hover: #ffffff;
+  --color-acao-texto: #111318;
+  --color-foco: #f3f4f6;
+  --color-coral-claro: #6b2d23;
+  --color-vidro: rgb(44 47 56 / 0.5);
+  --color-vidro-forte: rgb(52 56 66 / 0.85);
+  --color-vidro-borda: rgb(255 255 255 / 0.07);
+  --color-trilho: rgb(255 255 255 / 0.09);
+  --color-coluna: #747986;
+  --color-ok: #4ade80;
+  --color-alerta: #f0a63c;
+  --color-erro: #f0716a;
+  --color-feriado: #2a2d36;
+  --color-borda: #3a3e49;
+  --color-chip-ok: #7ee2b0;
+  --color-chip-ok-fundo: #14372a;
+  --color-tracejado: #7d8390;
+  --color-erro-claro: #3b1d1f;
+  --color-erro-texto: #ffaaa4;
+  --color-alerta-claro: #3a2a12;
+  --color-alerta-texto: #f7c27a;
+  --color-info-claro: #12313d;
+  --color-info-texto: #8fd8ee;
+  --shadow-cartao: none;
+  --shadow-menu: none;
+}
+
+html, body { font-family: var(--font-sans); }
+body { margin: 0; background: var(--color-pagina); color: var(--color-tinta); -webkit-tap-highlight-color: transparent; }
+/* O Tailwind 4 não põe cursor de mão nos botões. */
+button:not(:disabled), summary { cursor: pointer; }
+:where(a, button, input, select, textarea, summary):focus-visible { outline: 2px solid var(--color-foco); outline-offset: 2px; }
+.painel { background: var(--painel); }
+@media (prefers-reduced-motion: reduce) { *, ::before, ::after { animation: none !important; transition: none !important; } }
+
+/* Fontes da lista do perfil da conta (mesmos nomes do worker); servem a amostra de PerfilConta.
+   Arquivos copiados de apps/worker/motor/fontes (licenças OFL em public/fontes). */
+@font-face { font-family: "Archivo"; src: url("/fontes/archivo-latin-wght.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Montserrat"; src: url("/fontes/Montserrat-wght.ttf") format("truetype"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Oswald"; src: url("/fontes/Oswald.ttf") format("truetype"); font-weight: 200 700; font-display: swap; }
+@font-face { font-family: "Playfair Display"; src: url("/fontes/PlayfairDisplay.ttf") format("truetype"); font-weight: 400 900; font-display: swap; }
+@font-face { font-family: "Fredoka"; src: url("/fontes/fredoka-600.woff2") format("woff2"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "Fredoka"; src: url("/fontes/fredoka-700.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Bebas Neue"; src: url("/fontes/BebasNeue-Regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
