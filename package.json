@@ -2,8 +2,8 @@
   "name": "studioviral",
   "version": "1.0.0",
   "private": true,
-  "description": "StudioViral: agenda, gera e publica carrosséis no Instagram. Grátis para uso não comercial.",
-  "license": "SEE LICENSE IN LICENSE.md",
+  "description": "StudioViral: agenda, gera e publica carrosséis no Instagram. Grátis e de código aberto.",
+  "license": "MIT",
   "engines": {
     "node": ">=24"
   },

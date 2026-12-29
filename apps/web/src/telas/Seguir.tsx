@@ -15,7 +15,7 @@ export function Seguir({ aoContinuar }: { aoContinuar: () => void }) {
     <main className="mx-auto mt-12 max-w-md px-4 pb-10 sm:mt-20">
       <h1 className="m-0 mb-4 text-[clamp(34px,9vw,52px)] leading-[1.05] font-normal tracking-[-0.035em]">StudioViral</h1>
       <p className="m-0 mb-7 text-[15px] leading-normal text-apoio">
-        O sistema é grátis para uso não comercial. Em troca, siga quem fez nas duas redes para liberar o acesso.
+        O sistema é grátis. Em troca, siga quem fez nas duas redes para liberar o acesso.
       </p>
       <div className="flex flex-col gap-3 rounded-[24px] border border-filete bg-cartao p-[22px] shadow-cartao">
         {REDES.map((r) => {

@@ -177,7 +177,7 @@ Rode o `e2e` com os outros testes parados: usam o mesmo banco. Os testes apagam 
 
 ## Licença
 
-Código disponível para **uso não comercial**, sob a [PolyForm Noncommercial 1.0.0](LICENSE.md). Você pode usar, estudar e modificar para fins pessoais, de estudo e sem fins lucrativos. **Não pode** vender, oferecer como serviço nem usar para trabalho ou negócio, o que inclui o perfil de uma empresa. Para uso comercial, fale com [@correainfo](https://www.instagram.com/correainfo/).
+Código aberto, sob a [licença MIT](LICENSE). Você pode usar, modificar, distribuir e vender, inclusive em trabalho e negócio, desde que mantenha o aviso de copyright e o texto da licença.
 
 Não vem com garantia nem suporte.
 

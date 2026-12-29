@@ -1,6 +1,6 @@
 # Avisos de terceiros
 
-A licença do StudioViral (`LICENSE.md`) não vale para o que está nesta lista: cada item segue a licença dele.
+A licença do StudioViral (MIT, em `LICENSE`) não vale para o que está nesta lista: cada item segue a licença dele.
 
 | Item | Onde | Licença |
 |---|---|---|
