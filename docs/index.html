@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StudioViral grátis</title>
+<meta name="description" content="Agenda, gera e publica carrosséis no Instagram. Grátis e de código aberto.">
+<meta property="og:title" content="StudioViral grátis">
+<meta property="og:description" content="Agenda, gera e publica carrosséis no Instagram. Grátis e de código aberto.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://angelolmcorrea.github.io/studioviral-free/">
+<meta property="og:image" content="https://angelolmcorrea.github.io/studioviral-free/capa.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+@font-face{font-family:Jakarta;src:url(fonte.woff2) format("woff2");font-weight:200 800;font-display:swap}
+:root{--fundo:#eef0f3;--cartao:#fff;--tinta:#111318;--apoio:#4b5059;--borda:#d5d8de;--ok:#0a6b45;--acao:#111318;--acao-texto:#fff}
+@media(prefers-color-scheme:dark){:root{--fundo:#0f1014;--cartao:#1b1c21;--tinta:#f4f5f7;--apoio:#b4b8c1;--borda:#3a3c44;--ok:#6fe3a5;--acao:#f4f5f7;--acao-texto:#111318}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fundo);color:var(--tinta);font:15px/1.5 Jakarta,system-ui,sans-serif}
+main{max-width:448px;margin:0 auto;padding:clamp(40px,10vh,88px) 16px 40px}
+h1{margin:0 0 14px;font-size:clamp(38px,10vw,52px);line-height:1.05;font-weight:400;letter-spacing:-.035em}
+p{margin:0;color:var(--apoio)}
+.cartao{margin:26px 0 20px;padding:22px;display:grid;gap:12px;background:var(--cartao);border:1px solid var(--borda);border-radius:24px}
+.rede{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:58px;padding:8px 16px;border:1px solid var(--borda);border-radius:16px;color:var(--tinta);text-decoration:none}
+.rede:hover{border-color:var(--apoio)}
+.rede b{display:block;font-weight:600}.rede small{font-size:14px;color:var(--apoio)}
+.rede em{font-style:normal;font-size:12px;font-weight:600;color:var(--apoio)}.rede.feito em{color:var(--ok)}
+button{min-height:48px;border:0;border-radius:999px;background:var(--acao);color:var(--acao-texto);font:600 15px Jakarta,system-ui,sans-serif;cursor:pointer}
+button:disabled{opacity:.5;cursor:not-allowed}
+:focus-visible{outline:2px solid var(--tinta);outline-offset:3px}
+.nota{font-size:13px}
+</style>
+</head>
+<body>
+<main>
+<h1>StudioViral</h1>
+<p>Agenda, gera e publica carrosséis no Instagram. É grátis: siga nas duas redes para liberar o link.</p>
+<div class="cartao">
+<a class="rede" data-rede="x" href="https://x.com/playerdev420" target="_blank" rel="noopener noreferrer"><span><b>Seguir no X</b><small>@playerdev420</small></span><em>Abrir perfil</em></a>
+<a class="rede" data-rede="instagram" href="https://www.instagram.com/correainfo/" target="_blank" rel="noopener noreferrer"><span><b>Seguir no Instagram</b><small>@correainfo</small></span><em>Abrir perfil</em></a>
+<button id="baixar" type="button" disabled>Abrir o StudioViral no GitHub</button>
+<p class="nota" role="status" id="nota">Abra os dois perfis para liberar o botão.</p>
+</div>
+<p class="nota">Precisa de Windows e de assinatura paga do Claude. O passo a passo está na página do GitHub.</p>
+</main>
+<script>
+var CHAVE="sv:seguir-pagina",abertas=[];
+try{abertas=(localStorage.getItem(CHAVE)||"").split(",")}catch(e){}
+var redes=[].slice.call(document.querySelectorAll(".rede")),botao=document.getElementById("baixar");
+function mostrar(){
+  var n=0;
+  redes.forEach(function(r){var ok=abertas.indexOf(r.dataset.rede)>=0;if(ok)n++;r.classList.toggle("feito",ok);r.querySelector("em").textContent=ok?"Aberto":"Abrir perfil"});
+  botao.disabled=n<redes.length;
+  if(n===redes.length)document.getElementById("nota").textContent="Liberado. Valeu por seguir!";
+}
+redes.forEach(function(r){
+  function abrir(){if(abertas.indexOf(r.dataset.rede)<0)abertas.push(r.dataset.rede);try{localStorage.setItem(CHAVE,abertas.join(","))}catch(e){}mostrar()}
+  r.addEventListener("click",abrir);r.addEventListener("auxclick",function(e){if(e.button===1)abrir()});
+});
+botao.addEventListener("click",function(){location.href="https://github.com/angelolmcorrea/studioviral-free"});
+mostrar();
+</script>
+</body>
+</html>
